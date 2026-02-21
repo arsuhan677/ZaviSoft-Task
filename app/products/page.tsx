@@ -4,12 +4,10 @@ import ProductGallery from "@/components/Gallery/ProductGallery";
 import ProductInfo from "@/components/Gallery/ProductInfo";
 
 
-// এই ফাংশনটি এপিআই থেকে ডাটা নিয়ে আসবে
 async function getProduct(id: string) {
   // const res = await fetch(`https://api.example.com/products/${id}`);
   // return res.json();
   
-  // ডামি ডাটা (API না থাকলে যা দেখাবে)
   return {
     name: "Adidas 4DFWD X Parley Running Shoes",
     price: 125.00,

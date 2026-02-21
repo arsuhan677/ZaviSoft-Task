@@ -2,17 +2,20 @@ import React from "react";
 
 const HeroText = () => {
   return (
-    <div className="w-full container mx-auto  flex justify-center py-4">
+    <div className="w-full lg:w-full container mx-auto flex justify-center py-4">
       <h1
         className={`
           font-rubik
           font-bold
-          text-[210.5px]
+          lg:text-[223.5px]
+          text-[60px]
           leading-[100%]
           uppercase
           tracking-[0%]
-          w-[1318px]
-          h-[265px]
+          w-[354px]
+          h-[71px]
+          lg:w-[1318px]
+          lg:h-[265px]
           flex flex-wrap justify-center items-center
         `}
       >

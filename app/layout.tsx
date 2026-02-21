@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Comon/Navbar";
-import Footer from "@/components/Comon/Footer";
+import Navbar from "@/components/Shared/Navbar";
+import Footer from "@/components/Shared/Footer";
 
 import { Provider } from 'react-redux'
-// import { store } from "./store/store";
+import ReduxProvider from "@/lib/ReduxProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,11 +32,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {/* <Provider store={store}> */}
+        <ReduxProvider>
         <Navbar />
         {children}
         <Footer />
-        {/* </Provider>, */}
+        </ReduxProvider>
       </body>
     </html>
   );

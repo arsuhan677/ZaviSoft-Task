@@ -33,7 +33,7 @@ const ProductGallery: React.FC<GalleryProps> = ({ images }) => {
               key={i}
               className="relative w-20 h-20 flex-shrink-0 rounded-[16px] overflow-hidden bg-white border"
             >
-              <Image src={img} alt="thumb" fill className="object-cover" />
+              <Image src={img} alt="thumb" fill className="object-cover " />
             </div>
           ))}
         </div>

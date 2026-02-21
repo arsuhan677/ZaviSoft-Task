@@ -93,8 +93,9 @@ export default function ReviewsSection({
   ],
 }: ReviewsSectionProps) {
   return (
-    <section className="bg-[#e5e5e5] py-16">
+    <section className="py-16">
       <div className="max-w-[1320px] mx-auto px-6">
+        {/* Header */}
         <div className="flex flex-col md:flex-row items-center justify-between mb-10 gap-4 md:gap-0">
           <h2 className="text-[74px] font-bold tracking-wide">REVIEWS</h2>
           <button className="bg-blue-600 text-white text-sm px-6 py-2 rounded-md hover:bg-blue-700 transition-colors">

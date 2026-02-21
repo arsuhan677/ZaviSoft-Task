@@ -85,7 +85,7 @@ export default function CategoriesSection() {
         {categories.map((item, index) => (
           <div
             key={index}
-            className={`min-w-full md:min-w-[50%] snap-start p-8 md:p-12 flex flex-col justify-between h-[500px] md:h-[600px] flex-shrink-0 
+            className={`min-w-full md:min-w-[50%] snap-start p-8 md:p-12 md:px-6 flex flex-col justify-between h-[500px] md:h-[600px] flex-shrink-0 
               ${index === 0 ? "rounded-tl-[48px]" : ""}
             `}
             style={{ backgroundColor: item.color }}

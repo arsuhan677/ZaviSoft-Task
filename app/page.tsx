@@ -12,7 +12,8 @@ import ReviewsSection from "@/components/Reviews/Reviews";
 
 export default function Home() {
   return (
-    <div className="space-y-10 p-6 bg-[#E7E7E3]">
+    <div className="">
+    {/* // <div className="space-y-10 p-6 bg-[#E7E7E3]"> */}
       <HeroText />
       <HeroThumble />
       <ProductGrid />

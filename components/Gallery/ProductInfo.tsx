@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import { Heart } from "lucide-react";
+import Link from "next/link";
+import { Button } from "../ui/Button";
 
 interface ProductInfoProps {
   product: {
@@ -23,7 +25,7 @@ const ProductInfo: React.FC<ProductInfoProps> = ({ product }) => {
         <span className="bg-[#4A69E2] text-white text-[12px] font-bold px-3 py-1.5 rounded-lg uppercase inline-block">
           {product.category || "New Release"}
         </span>
-        <h1 className="text-[32px] md:text-[36px] font-bold text-[#232321] leading-[1.1] mt-4 uppercase">
+        <h1 className="lg:text-[32px] text-[20px] font-bold text-[#232321] leading-[1.1] mt-4 uppercase">
           {product.name}
         </h1>
         <p className="text-[#4A69E2] text-[24px] font-bold mt-2">
@@ -55,7 +57,7 @@ const ProductInfo: React.FC<ProductInfoProps> = ({ product }) => {
             SIZE CHART
           </button>
         </div>
-        <div className="grid grid-cols-5 gap-2">
+        <div className="grid lg:grid-cols-8 grid-cols-6 gap-2">
           {product.sizes.map((s) => (
             <button
               key={s}
@@ -73,18 +75,22 @@ const ProductInfo: React.FC<ProductInfoProps> = ({ product }) => {
       </div>
 
       {/* Actions */}
-      <div className="flex flex-col gap-3">
-        <div className="flex gap-2">
-          <button className="flex-1 bg-[#232321] text-white font-bold py-4 rounded-lg uppercase text-[14px]">
-            Add to Cart
-          </button>
-          <button className="p-4 bg-[#232321] text-white rounded-lg">
+      <div className="flex flex-col gap-[10px]">
+        <div className="flex gap-[8px]">
+          <Link href={`/product/${product.name}`} passHref className="w-[430px] h-[48px]">
+            <Button variant="primary" fullWidth className="uppercase">
+              add to card
+            </Button>
+          </Link>
+          <button className="h-[44px] w-[55px] items-center justify-center flex bg-[#232321] text-white rounded-lg">
             <Heart size={20} />
           </button>
         </div>
-        <button className="w-full bg-[#4A69E2] text-white font-bold py-4 rounded-lg uppercase text-[14px]">
-          Buy It Now
-        </button>
+        <Link href={`/product/${product.name}`} passHref className="">
+          <Button variant="secondary" fullWidth className="uppercase bg-[#4A69E2]">
+            buy it now
+          </Button>
+        </Link>
       </div>
 
       <div className="pt-6 border-t border-gray-300">

@@ -14,7 +14,7 @@ const ShoppingBag = () => {
   const total = subtotal + deliveryFee;
 
   return (
-    <div className="bg-[#ebedee] min-h-screen p-4 md:p-12 font-sans text-[#111]">
+    <div className="min-h-screen p-4 md:p-12 font-sans text-[#111]">
       <div className="max-w-6xl mx-auto">
         
         <div className="mb-8">
