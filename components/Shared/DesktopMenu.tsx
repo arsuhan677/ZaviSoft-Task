@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import arrow from "@/src/assets/caret_down.png";
 
 export function DesktopMenu() {
   return (
@@ -16,7 +15,7 @@ export function DesktopMenu() {
       <div className="relative group">
         <div className="flex items-center gap-1 cursor-pointer">
           <span className="font-primary font-semibold">Men</span>
-          <Image src={arrow} height={12} width={12} alt="arrow" />
+          <Image src="/assets/caret_down.png" height={12} width={12} alt="arrow" />
         </div>
 
         <div className="absolute top-full left-0 mt-3 w-48 rounded-xl bg-white shadow-lg 
@@ -33,7 +32,7 @@ export function DesktopMenu() {
       <div className="relative group">
         <div className="flex items-center gap-1 cursor-pointer">
           <span className="font-primary font-semibold">Women</span>
-          <Image src={arrow} height={12} width={12} alt="arrow" />
+          <Image src="/assets/caret_down.png" height={12} width={12} alt="arrow" />
         </div>
 
         <div className="absolute top-full left-0 mt-3 w-48 rounded-xl bg-white shadow-lg 

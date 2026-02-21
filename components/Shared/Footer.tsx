@@ -1,26 +1,26 @@
-import logo1 from "@/src/assets/Group 1.png";
+// import logo1 from "@/public/assets/Group 1.png";
 import Image from "next/image";
 import Link from "next/link";
 
-import facebook from "@/src/assets/ic_baseline-facebook.png";
-import instagram from "@/src/assets/mdi_instagram.png";
-import tiktok from "@/src/assets/ic_baseline-tiktok.png";
-import tweeter from "@/src/assets/mdi_twitter.png";
+// import facebook from "@/public/assets/ic_baseline-facebook.png";
+// import instagram from "@/public/assets/mdi_instagram.png";
+// // import tiktok from "@/public/assets/mdi_tiktok.png";
+// import tweeter from "@/public/assets/mdi_twitter.png";
 
-import logo from "@/src/assets/Logo (1).png"
+// import logo from "@/public/assets/Group 2.png";
 
 export default function Footer() {
   return (
     <>
-      <div className="pb-20 ">
+      <div className="pb-10 container mx-auto">
         {/* footer-top */}
         <div className="bg-[#4A69E2] px-4 pt-5 md:px-12 lg:px-18 md:pt-16 pb-30 md:flex justify-between items-center rounded-[16px] md:rounded-[30px] lg:rounded-[48px]">
           <div className="w-full md:w-[60%] lg:w-[50%] flex flex-col space-y-9 md:space-y-6 ">
             <div className="flex flex-col space-y-4">
-              <h3 className="font-primary uppercase font-semibold text-[30px] md:text-[38px] lg:text-[48px] leading-8 md:leading-14 tracking-tight">
+              <h3 className="text-[#E7E7E3] uppercase font-semibold text-[30px] md:text-[38px] lg:text-[48px] leading-8 md:leading-14 tracking-tight">
                 Join our KicksPlus Club & get 15% off
               </h3>
-              <p className="md:text-[16px] lg:text-[20px] font-secondary">
+              <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">
                 Sign up for free! Join the community.
               </p>
             </div>
@@ -31,14 +31,14 @@ export default function Footer() {
                 className="border px-4 py-2.5 rounded-xl w-full"
                 placeholder="Email Address"
               />
-              <button className="bg-black cursor-pointer rounded-xl px-6 py-2 font-primary font-medium uppercase">
+              <button className="bg-black cursor-pointer rounded-xl px-6 py-2 text-[#E7E7E3] font-medium uppercase">
                 Submit
               </button>
             </div>
           </div>
           <div className="md:flex justify-center items-center w-full md:w-[30%] lg:w-[40%] ">
             <div className=" relative w-50 h-20 md:w-87.75 md:h-22">
-              <Image src={logo1} fill alt="logo" className=" object-contain" />
+              <Image src="/assets/Group 1.png" fill alt="logo" className=" object-contain" />
             </div>
           </div>
         </div>
@@ -50,7 +50,7 @@ export default function Footer() {
               <h3 className="md:text-[28px] lg:text-[36px] text-[#FFA52F] font-primary font-semibold">
                 About us
               </h3>
-              <p className="md:text-[16px] lg:text-[20px] font-secondary w-[90%]">
+              <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3] w-[90%]">
                 We are the biggest hyperstore in the universe. We got you all
                 cover with our exclusive collections and latest drops.
               </p>
@@ -61,22 +61,22 @@ export default function Footer() {
               </h3>
               <div>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Runners</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Runners</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Sneakers</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Sneakers</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Basketball</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Basketball</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Outdoor</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Outdoor</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Golf</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Golf</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Hiking</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Hiking</p>
                 </Link>
               </div>
             </div>
@@ -86,13 +86,13 @@ export default function Footer() {
               </h3>
               <div>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">About</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">About</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Contact</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Contact</p>
                 </Link>
                 <Link href="/">
-                  <p className="md:text-[16px] lg:text-[20px] font-secondary">Blog</p>
+                  <p className="md:text-[16px] lg:text-[20px] text-[#E7E7E3]">Blog</p>
                 </Link>
               </div>
             </div>
@@ -103,7 +103,7 @@ export default function Footer() {
               <div className="flex space-x-4">
                 <Link href="/" className="w-4 h-4 lg:w-6lg:h-6 relative">
                   <Image
-                    src={facebook}
+                    src="/assets/ic_baseline-facebook.png"
                     fill
                     alt="facebook"
                     className="object-contain"
@@ -111,7 +111,7 @@ export default function Footer() {
                 </Link>
                 <Link href="/" className="w-4 h-4 lg:w-6lg:h-6 relative">
                   <Image
-                    src={instagram}
+                    src="/assets/mdi_instagram.png"
                     fill
                     alt="facebook"
                     className="object-contain"
@@ -119,7 +119,7 @@ export default function Footer() {
                 </Link>
                 <Link href="/" className="w-4 h-4 lg:w-6lg:h-6 relative">
                   <Image
-                    src={tweeter}
+                    src="/assets/mdi_twitter.png"
                     fill
                     alt="facebook"
                     className="object-contain"
@@ -127,7 +127,7 @@ export default function Footer() {
                 </Link>
                 <Link href="/" className="w-4 h-4 lg:w-6lg:h-6 relative">
                   <Image
-                    src={tiktok}
+                    src="/assets/mdi_tiktok.png"
                     fill
                     alt="facebook"
                     className="object-contain"
@@ -137,9 +137,9 @@ export default function Footer() {
               </div>
             </div>
           </div>
-          <Link href="/" className="w-85 h-13 md:w-180 md:h-28 lg:w-318 lg:h-50  relative">
+          <Link href="/" className="w-85 h-13 md:w-180 md:h-28 lg:w-318 lg:h-50 relative">
                   <Image
-                    src={logo}
+                    src="/assets/Group.png"
                     fill
                     alt="facebook"
                     className="object-contain"

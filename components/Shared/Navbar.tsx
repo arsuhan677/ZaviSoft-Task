@@ -47,9 +47,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import logo from "@/src/assets/Logo.png";
-import serach from "@/src/assets/serarch.png";
-import user from "@/src/assets/Vector.png";
+// import logo from "@/src/assets/Logo.png";
+// import serach from "@/src/assets/serarch.png";
+// import user from "@/src/assets/Vector.png";
 import { DesktopMenu } from "./DesktopMenu";
 import { MobileMenu } from "./MobileMenu";
 
@@ -62,16 +62,16 @@ export default function Navbar() {
       <MobileMenu />
 
       <Link href="/" className="w-22 h-5 lg:w-32 lg:h-8 relative">
-        <Image src={logo} fill alt="logo" className="object-contain"  />
+        <Image src="/assets/Logo.png" fill alt="logo" className="object-contain"  />
       </Link>
 
       <div className="flex items-center space-x-2.25 lg:space-x-10">
 
          <Link href="/" className="hidden lg:block">
-             <Image src={serach} height={22} width={22} alt="search" />
+             <Image src="/assets/serach.png" height={22} width={22} alt="search" />
         </Link>
         <Link href="/" className="w-4 h-4 lg:w-5.5 lg:h-5.5 relative">
-            <Image src={user} fill alt="user" className="object-contain" />
+            <Image src="/assets/Vector.png" fill alt="user" className="object-contain" />
         </Link>
         
 
