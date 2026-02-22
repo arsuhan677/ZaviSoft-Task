@@ -1,46 +1,61 @@
-// "use client";
 
-// import { useParams } from "next/navigation";
-// import { useGetProductByIdQuery } from "@/redux/api/productApi";
-// // import Loader from "@/components/Loader";
-// // import ErrorState from "@/components/ErrorState";
-// import { useDispatch } from "react-redux";
-// // import { addToCart } from "@/redux/features/cartSlice";
+import ProductGallery from "@/components/Gallery/ProductGallery";
+import ProductInfo from "@/components/Gallery/ProductInfo";
+interface PageProps {
+  params: {
+    id: string;
+  };
+}
 
-// export default function ProductDetails() {
-//   const { id } = useParams();
-//   const dispatch = useDispatch();
-//   const { data, isLoading, error } = useGetProductByIdQuery(id as string);
+async function getProduct(id: string) {
+  try {
+    const res = await fetch(`https://api.escuelajs.co/api/v1/products/${id}`, {
+      next: { revalidate: 60 },
+    });
 
-//   if (isLoading) return <Loader />;
-//   if (error) return <ErrorState />;
+    if (!res.ok) {
+      throw new Error("Failed to fetch product");
+    }
 
-//   return (
-//     <div className="p-8 grid md:grid-cols-2 gap-8">
-//       <img src={data.images[0]} alt={data.title} />
-//       <div>
-//         <h1 className="text-2xl font-bold">{data.title}</h1>
-//         <p className="mt-4">{data.description}</p>
-//         <p className="text-xl text-green-600 mt-4">${data.price}</p>
+    return res.json();
+  } catch (error) {
+    console.error("Error fetching product:", error);
+    return null;
+  }
+}
 
-//         <button
-//           onClick={() => dispatch(addToCart(data))}
-//           className="bg-black text-white px-4 py-2 mt-4 rounded"
-//         >
-//           Add to Cart
-//         </button>
-//       </div>
-//     </div>
-//   );
-// }
+export default async function ProductDetailsPage({ params }: PageProps) {
+  const resolvedParams = await params;
+  const product = await getProduct(resolvedParams.id);
 
+  if (!product) {
+    return (
+      <div className="container mx-auto py-20 px-4 text-center">
+        <h1 className="text-3xl font-bold text-red-600">Product not found</h1>
+      </div>
+    );
+  }
 
-import React from 'react'
+  const productData = {
+    id: product.id,
+    name: product.title,
+    price: product.price,
+    description: product.description,
+    images: product.images || [],
+    colors: ["#000000", "#FFFFFF", "#FF0000"],
+    sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+    category: product.category?.name || "General",
+  };
 
-export default function page() {
   return (
-    <div>
-      hello product page id
-    </div>
-  )
+    <main className="">
+      {/* Product Details Section */}
+      <div className="container mx-auto px-4 py-12">
+        <div className="grid lg:grid-cols-12 gap-8 md:gap-12">
+          <ProductGallery images={productData.images} />
+          <ProductInfo product={productData} />
+        </div>
+      </div>
+    </main>
+  );
 }

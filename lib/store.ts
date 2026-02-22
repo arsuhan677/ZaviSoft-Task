@@ -1,10 +1,14 @@
-import { configureStore } from "@reduxjs/toolkit";
-import categoryReducer from "../features/category/categorySlice";
-import productsReducer from "../features/products/productsSlice";
 
-export default configureStore({
+import { configureStore } from "@reduxjs/toolkit";
+import productReducer from "@/features/products/productsSlice";
+import categorieReducer from "@/features/category/categoriesSlice";
+
+export const store = configureStore({
   reducer: {
-    categories: categoryReducer,
-    products: productsReducer,
+    product: productReducer,
+    categorie: categorieReducer,
   },
 });
+
+export type RootState = ReturnType<typeof store.getState>;
+export type AppDispatch = typeof store.dispatch;

@@ -5,15 +5,21 @@ import HeroText from "@/components/Home/HeroText";
 import HeroThumble from "@/components/Home/HeroThumble";
 import ProductGrid from "@/components/Product/ProductGrid";
 import ReviewsSection from "@/components/Reviews/Reviews";
-// import { useGetProductsQuery } from "@/redux/api/productApi";
-// import HeroSection from "@/components/HeroSection";
-// import HeroTitle from "@/components/HeroTitle";
-
+import { fetchCategories } from "@/features/category/categoriesSlice";
+import { fetchProducts } from "@/features/products/productsSlice";
+import { AppDispatch } from "@/lib/store";
+import { useEffect } from "react";
+import { useDispatch } from "react-redux";
 
 export default function Home() {
+  const dispatch = useDispatch<AppDispatch>();
+
+  useEffect(() => {
+    dispatch(fetchProducts());
+    dispatch(fetchCategories());
+  }, [dispatch]);
   return (
     <div className="">
-    {/* // <div className="space-y-10 p-6 bg-[#E7E7E3]"> */}
       <HeroText />
       <HeroThumble />
       <ProductGrid />

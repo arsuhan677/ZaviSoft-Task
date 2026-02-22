@@ -7,6 +7,7 @@ import { Button } from "../ui/Button";
 
 interface ProductInfoProps {
   product: {
+    id: number;
     name: string;
     price: number;
     colors: string[];
@@ -77,7 +78,7 @@ const ProductInfo: React.FC<ProductInfoProps> = ({ product }) => {
       {/* Actions */}
       <div className="flex flex-col gap-[10px]">
         <div className="flex gap-[8px]">
-          <Link href={`/product/${product.name}`} passHref className="w-[430px] h-[48px]">
+          <Link href={`/product/${product.id}`} passHref className="w-[430px] h-[48px]">
             <Button variant="primary" fullWidth className="uppercase">
               add to card
             </Button>
@@ -86,7 +87,7 @@ const ProductInfo: React.FC<ProductInfoProps> = ({ product }) => {
             <Heart size={20} />
           </button>
         </div>
-        <Link href={`/product/${product.name}`} passHref className="">
+        <Link href={`/product/${product.id}`} passHref className="">
           <Button variant="secondary" fullWidth className="uppercase bg-[#4A69E2]">
             buy it now
           </Button>

@@ -56,7 +56,7 @@ import { MobileMenu } from "./MobileMenu";
 
 export default function Navbar() {
   return (
-    <div className="bg-white flex justify-between items-center mt-8 p-4 lg:p-8 rounded-[12px] lg:rounded-3xl">
+    <div className="container mx-auto bg-white flex justify-between items-center mt-8 p-4 lg:p-8 rounded-[12px] lg:rounded-3xl">
 
       <DesktopMenu />
       <MobileMenu />
